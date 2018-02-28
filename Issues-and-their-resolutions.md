@@ -10,9 +10,9 @@ Issue:Normal account doesn't have a password
 Resolution: Password added to normal account and accountPassword renamed to accountPin for clarity
 Justification: Normal account should have a password allowing the users to log on remotely via a website/app which should have a separate username and password to the smart cards id & pin
 --------------------
-Issue:
-Resolution:
-Justification:
+Issue: (UI) Main menu has cancel and logout button?
+Resolution:Removed cancel button
+Justification: Its redundant the buttons both do the same thing.
 --------------------
 Issue:
 Resolution:
