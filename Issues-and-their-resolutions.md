@@ -14,6 +14,22 @@ Issue: (UI) Main menu has cancel and logout button?
 Resolution:Removed cancel button
 Justification: Its redundant the buttons both do the same thing.
 --------------------
+Issue:(UI) Top-up only allows fixed amount increments for top-up
+Resolution: Allowed user to enter custom amount.
+Justification: Fixed amounts seems silly for top-up using a card.
+--------------------
+Issue:
+Resolution:
+Justification:
+--------------------
+Issue:
+Resolution:
+Justification:
+--------------------
+Issue:
+Resolution:
+Justification:
+--------------------
 Issue:
 Resolution:
 Justification:
