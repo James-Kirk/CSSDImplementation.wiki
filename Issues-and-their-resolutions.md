@@ -18,9 +18,9 @@ Issue:(UI) Top-up only allows fixed amount increments for top-up
 Resolution: Allowed user to enter custom amount.
 Justification: Fixed amounts seems silly for top-up using a card.
 --------------------
-Issue:
-Resolution:
-Justification:
+Issue: Type is a string
+Resolution: Changed type to enum
+Justification: No longer need to type cast randomly throughout the program just get back and enum
 --------------------
 Issue:
 Resolution:
