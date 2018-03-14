@@ -4,4 +4,4 @@ James:
 Calendar Picker, Preview, Good Defaults
 Alex:
 
-Ellie:
+Ellie: simpleton
